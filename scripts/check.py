@@ -101,7 +101,7 @@ REQUIRED_HTML = [
     "2015 – 2017 Co-founder, Knedlik Tech, travel mobile app",
     "2013 – 2015 PM and tech lead, Globus, mobile and web portfolio",
     "I also build my own products.",
-    "NicePass", "VPNKill", "A packet-level VPN kill switch for macOS. Free on the Mac App Store.", "Rostok",
+    "NicePass", "VPNKill", "A packet-level VPN kill switch for macOS. Free on the Mac App Store.", "Rostok", "Rover Story",
     # Task 8: contact and footer (spec §3.8–3.9)
     "Let's talk about your product.",
     "Tell me about your product, the team you have and what is not moving. I will tell you honestly whether I can help.",
@@ -115,6 +115,7 @@ REQUIRED_LLMS = [
     "https://linkedin.com/in/alexkonyakhin", "https://t.me/pieceofwave", "https://calendar.app.google/ats6knZjWvwpJUbp9",
     "https://alexkonyakhin.com/sr/",
     "Rostok", "https://rostok.dance/",
+    "Rover Story (https://playroverstory.com/)",
     "16 operational clusters", "since 2013", "founded or co-founded three companies", "Erasoft.io", "2015", "2022",
 ]
 FORBIDDEN = [
@@ -138,6 +139,7 @@ EXACT_HREFS = {
     "https://nicepass.cc/",
     "https://vpnkill.com/",
     "https://rostok.dance/",
+    "https://playroverstory.com/",
 }
 REQUIRED_CTAS = {
     ("book_call", "header"),
@@ -235,7 +237,7 @@ REQUIRED_HTML_SR = [
     "2017 – 2019 Suosnivač, Togezzer, interna komunikacija za distribuirane timove",
     "2015 – 2017 Suosnivač, Knedlik Tech, mobilna aplikacija za putovanja",
     "2013 – 2015 PM i tech lead, Globus, portfolio mobilnih i veb projekata",
-    "Pravim i sopstvene proizvode.", "NicePass", "VPNKill", "Kill switch za VPN na nivou paketa, za macOS. Besplatan u Mac App Store-u.", "Rostok",
+    "Pravim i sopstvene proizvode.", "NicePass", "VPNKill", "Kill switch za VPN na nivou paketa, za macOS. Besplatan u Mac App Store-u.", "Rostok", "Rover Story",
     # contact and footer (§3.8–3.9)
     "Razgovarajmo o vašem proizvodu.",
     "Recite mi nešto o svom proizvodu, timu koji imate i onome što ne napreduje. Iskreno ću vam reći da li mogu da pomognem.",

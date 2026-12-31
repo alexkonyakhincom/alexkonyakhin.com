@@ -530,3 +530,8 @@ Owner decision: VPNKill is listed again, between NicePass and Rostok. It is a
 free app already shipped to the Mac App Store that takes none of the owner's
 time, and it shows engineering depth. Its line reads "A packet-level VPN kill
 switch for macOS. Free on the Mac App Store." Stopwell stays off the page.
+
+## Revision, 31 December 2026 — Rover Story
+
+Both pages list [Rover Story](https://playroverstory.com/) after Rostok.
+The link shows only the project name and the usual arrow.
